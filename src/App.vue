@@ -10,10 +10,18 @@
 import { Transition } from 'vue';
 import { RouterView } from 'vue-router'
 import { hideSplashScreen } from './services/capacitor/splashScreen';
+import { useServerStore } from './stores/server';
 
 export default {
   components: { RouterView, Transition },
-  mounted() {
+  data() {
+    return {
+      server: useServerStore()
+    }
+  },
+  async mounted() {
+    await this.server.init()
+    this.server.checkIsLogged()
     hideSplashScreen()
   }
 }

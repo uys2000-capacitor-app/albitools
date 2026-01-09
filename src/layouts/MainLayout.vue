@@ -1,27 +1,26 @@
 <template>
-  <div class="drawer">
-    <input id="drawer" type="checkbox" class="drawer-toggle" />
-    <div class="drawer-content flex flex-col">
-      <TheHeader />
+  <div class="flex flex-col h-full flex-nowrap overflow-hidden">
+    <TheHeader />
+    <div class="flex flex-col grow overflow-auto">
       <RouterView v-slot="{ Component }">
         <Transition name="layout">
-          <component :is="Component" />
+          <keep-alive>
+            <component :is="Component" />
+          </keep-alive>
         </Transition>
       </RouterView>
     </div>
-    <TheDrawer />
   </div>
 </template>
 
 <script lang="ts">
-import { defineAsyncComponent, Transition } from 'vue';
+import { defineAsyncComponent, KeepAlive, Transition } from 'vue';
 import { RouterView } from 'vue-router'
 
 export default {
   components: {
-    RouterView, Transition,
+    RouterView, Transition, KeepAlive,
     TheHeader: defineAsyncComponent(() => import('@/components/shared/TheHeader.vue')),
-    TheDrawer: defineAsyncComponent(() => import('@/components/shared/TheDrawer.vue'))
   }
 }
 </script>

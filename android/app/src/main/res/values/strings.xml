@@ -1,7 +1,7 @@
 <?xml version='1.0' encoding='utf-8'?>
 <resources>
-    <string name="app_name">UApp</string>
-    <string name="title_activity_main">UApp</string>
-    <string name="package_name">com.uys2000.uapp</string>
-    <string name="custom_url_scheme">com.uys2000.uapp</string>
+    <string name="app_name">AlbiTools</string>
+    <string name="title_activity_main">AlbiTools</string>
+    <string name="package_name">com.uys2000.albitools</string>
+    <string name="custom_url_scheme">com.uys2000.albitools</string>
 </resources>

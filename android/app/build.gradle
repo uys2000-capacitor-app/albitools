@@ -1,14 +1,14 @@
 apply plugin: 'com.android.application'
 
 android {
-    namespace "com.uys2000.uapp"
+    namespace "com.uys2000.albitools"
     compileSdk rootProject.ext.compileSdkVersion
     defaultConfig {
-        applicationId "com.uys2000.uapp"
+        applicationId "com.uys2000.albitools"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 1
-        versionName "1.0"
+        versionCode 102
+        versionName "1.0.2"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.

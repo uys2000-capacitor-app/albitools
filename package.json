@@ -16,9 +16,13 @@
   "dependencies": {
     "@capacitor/android": "^7.2.0",
     "@capacitor/core": "^7.2.0",
+    "@capacitor/local-notifications": "^7.0.3",
     "@capacitor/preferences": "^7.0.1",
     "@capacitor/splash-screen": "^7.0.1",
     "@tailwindcss/vite": "^4.1.2",
+    "@uys2000/u-http": "^0.0.1",
+    "@uys2000/u-server": "^1.0.3",
+    "jwt-decode": "^4.0.0",
     "material-design-icons": "^3.0.1",
     "pinia": "^3.0.1",
     "tailwindcss": "^4.1.2",

@@ -23,3 +23,6 @@ export const getPrefenceObject = async <T>(key: string) => {
   if (value) return JSON.parse(value) as T
   return null
 }
+export const removePrefence = async (key: string) => {
+  return Preferences.remove({ key: key })
+}
